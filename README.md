@@ -104,7 +104,7 @@ Diploma in Computer Engineering
     <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white">
   </a>
   <a href="https://x.com/RiteshJorle">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white">
+  <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white">
 </a>
 </p>
 
